@@ -1,44 +1,24 @@
-# Vana Jyoti
+# Smart Water Quality Advisory Assistant
 
-Virtual Herbal Garden for AYUSH medicinal plant exploration.
+Standalone Node.js project for the Johnstone River water-quality dataset. No packages need to be installed.
 
-## Smart Water Quality Advisory Assistant
+## Run in VS Code
 
-The additive `/water` module analyzes the supplied Johnstone River telemetry, cleans short sensor gaps, flags IQR anomalies, forecasts turbidity for the next 24 hours, and produces a cautious advisory. It works with deterministic safety rules by default; add `OPENAI_API_KEY` to `backend/.env` to enable the OpenAI Responses API wording layer. Start both applications, then open `http://localhost:3000/water`.
+1. Open the `Smart-Water-Quality-Assistant` folder in VS Code.
+2. Open its integrated terminal.
+3. Run `node server.js` (Node.js 18 or newer).
+4. Open `http://localhost:4000` in your browser.
 
-## Stack
+For auto-restart while editing, use `node --watch server.js`.
 
-- Frontend: Next.js 15 + React + Tailwind CSS
-- 3D UI: React Three Fiber + Drei
-- State: Zustand
-- Backend: Node.js + Express
-- Database: MongoDB Atlas ready
-- Storage target: AWS S3
+## Optional LLM integration
 
-## Structure
+Copy `.env.example` to `.env`, set `OPENAI_API_KEY`, then set that environment variable in your terminal before starting the server. Without it, the application uses its included deterministic safety-rule advisory.
 
-- `frontend/`: multipage web app
-- `backend/`: REST API, models, routes
+## Included pipeline
 
-## Run
-
-1. Install Node.js 20+
-2. Run `npm install`
-3. Run frontend: `npm run dev:frontend`
-4. Run backend: `npm run dev:backend`
-
-## Environment
-
-Frontend:
-
-- `NEXT_PUBLIC_API_BASE_URL=http://localhost:4000/api`
-
-Backend:
-
-- `PORT=4000`
-- `MONGODB_URI=your_mongodb_connection`
-- `CLIENT_URL=http://localhost:3000`
-- `AWS_REGION=ap-south-1`
-- `AWS_S3_BUCKET=your_bucket_name`
-- `AWS_ACCESS_KEY_ID=your_key`
-- `AWS_SECRET_ACCESS_KEY=your_secret`
+- Ingests 25,354 hourly records.
+- Flags IQR-based sensor anomalies and interpolates gaps no longer than six hours.
+- Forecasts the next 24 hours of turbidity with a regression model using hourly/daily cyclical features and trend.
+- Uses chronological 80/20 holdout validation.
+- Presents explicit screening guidance; it does not declare water potable or replace local regulatory advice.
