@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vana Jyoti | Virtual AYUSH Herbal Garden</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">VJ</span>
+          <div>
+            <p class="eyebrow">Virtual Herbal Garden</p>
+            <h1>Vana Jyoti</h1>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="plants.html">Plants</a>
+          <a class="nav-link" href="tours.html">Tours</a>
+          <a class="nav-link" href="journal.html">Journal</a>
+          <a class="nav-link" href="about.html">About AYUSH</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AYUSH Knowledge, Digitally Rooted</p>
+          <h2>Walk through an immersive medicinal garden from anywhere.</h2>
+          <p class="hero-text">
+            Vana Jyoti is a multipage virtual herbal garden designed to make AYUSH medicinal
+            plant knowledge accessible through interactive visuals, guided tours, searchable
+            collections, and personal study tools.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="plants.html">Explore Plants</a>
+            <a class="button secondary" href="tours.html">Start Virtual Tour</a>
+          </div>
+          <div class="hero-stats">
+            <article>
+              <strong id="plant-count">0</strong>
+              <span>Medicinal plants</span>
+            </article>
+            <article>
+              <strong>5</strong>
+              <span>AYUSH knowledge streams</span>
+            </article>
+            <article>
+              <strong>4</strong>
+              <span>Dedicated pages</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbital-glow"></div>
+          <div class="viewer-card">
+            <div class="viewer-header">
+              <p class="eyebrow">Interactive Plant Spotlight</p>
+              <h3 id="spotlight-name">Tulsi</h3>
+            </div>
+            <div class="plant-stage" aria-live="polite">
+              <div class="plant-3d" id="plant-3d">
+                <div class="stem"></div>
+                <div class="leaf leaf-a"></div>
+                <div class="leaf leaf-b"></div>
+                <div class="leaf leaf-c"></div>
+                <div class="leaf leaf-d"></div>
+                <div class="flower"></div>
+              </div>
+              <div class="stage-ground"></div>
+            </div>
+            <div class="viewer-controls">
+              <label for="rotate-range">Rotate View</label>
+              <input id="rotate-range" type="range" min="-35" max="35" value="0">
+              <button class="button tertiary" id="shuffle-spotlight">Change Plant</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Explore The Website</p>
+          <h2>A clearer structure for learning, discovery, and revision.</h2>
+        </div>
+        <div class="explore-grid">
+          <article class="info-card">
+            <h3>Plants Page</h3>
+            <p>Search medicinal plants, apply filters, open detailed botanical profiles, and save notes with bookmarks.</p>
+            <a class="button tertiary" href="plants.html">Open Collection</a>
+          </article>
+          <article class="info-card">
+            <h3>Tours Page</h3>
+            <p>Follow guided virtual tours focused on immunity, digestive balance, skin care, memory, and respiratory support.</p>
+            <a class="button tertiary" href="tours.html">Browse Tours</a>
+          </article>
+          <article class="info-card">
+            <h3>Journal Page</h3>
+            <p>Review bookmarked plants, revisit notes, and keep your study journey organized in one dedicated space.</p>
+            <a class="button tertiary" href="journal.html">Open Journal</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Why It Matters</p>
+          <h2>Traditional healing knowledge becomes easier to access and understand.</h2>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card">
+            <p class="eyebrow">Education</p>
+            <h3>Accessible learning</h3>
+            <p>Students and enthusiasts can study medicinal plants without needing access to a physical herbal garden.</p>
+          </article>
+          <article class="dashboard-card">
+            <p class="eyebrow">Preservation</p>
+            <h3>Knowledge continuity</h3>
+            <p>The platform helps preserve traditional botanical knowledge in a digital, shareable, and engaging format.</p>
+          </article>
+          <article class="dashboard-card">
+            <p class="eyebrow">Engagement</p>
+            <h3>Immersive experience</h3>
+            <p>Interactive visuals, narrated descriptions, and thematic tours make learning feel like a guided garden walk.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

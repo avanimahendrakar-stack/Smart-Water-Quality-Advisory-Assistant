@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Journal | Vana Jyoti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="journal">
+  <div class="app-shell">
+    <header class="page-header">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">VJ</span>
+          <div>
+            <p class="eyebrow">Virtual Herbal Garden</p>
+            <h1>Study Journal</h1>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="plants.html">Plants</a>
+          <a class="nav-link" href="tours.html">Tours</a>
+          <a class="nav-link" href="journal.html">Journal</a>
+          <a class="nav-link" href="about.html">About AYUSH</a>
+        </div>
+      </nav>
+      <div class="page-intro">
+        <p class="eyebrow">Personal Learning Space</p>
+        <h2>Review bookmarks, saved notes, and your botanical study progress.</h2>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="dashboard-grid">
+          <article class="dashboard-card">
+            <p class="eyebrow">Bookmarked Plants</p>
+            <h3 id="bookmark-total">0</h3>
+            <p>Plants you marked for quick return visits and revision.</p>
+          </article>
+          <article class="dashboard-card">
+            <p class="eyebrow">Saved Notes</p>
+            <h3 id="notes-total">0</h3>
+            <p>Your private browser-saved notes across the plant collection.</p>
+          </article>
+          <article class="dashboard-card">
+            <p class="eyebrow">Plant Library</p>
+            <h3 id="plant-count">0</h3>
+            <p>The number of medicinal plants currently available in the virtual garden.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Saved Study Notes</p>
+          <h2>Your notes are grouped by plant for quick revision.</h2>
+        </div>
+        <div class="notes-list" id="notes-list"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Bookmarked Collection</p>
+          <h2>Open any favourite directly from your journal.</h2>
+        </div>
+        <div class="plant-grid" id="bookmark-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <template id="plant-card-template">
+    <article class="plant-card">
+      <button class="bookmark-chip" type="button" aria-label="Bookmark plant"></button>
+      <div class="plant-art"></div>
+      <div class="plant-card-body">
+        <p class="plant-system"></p>
+        <h3></h3>
+        <p class="botanical-name"></p>
+        <p class="plant-summary"></p>
+        <div class="tag-row"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Explorer | Vana Jyoti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="plants">
+  <div class="app-shell">
+    <header class="page-header">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">VJ</span>
+          <div>
+            <p class="eyebrow">Virtual Herbal Garden</p>
+            <h1>Plant Explorer</h1>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="plants.html">Plants</a>
+          <a class="nav-link" href="tours.html">Tours</a>
+          <a class="nav-link" href="journal.html">Journal</a>
+          <a class="nav-link" href="about.html">About AYUSH</a>
+        </div>
+      </nav>
+      <div class="page-intro">
+        <p class="eyebrow">Searchable Collection</p>
+        <h2>Search, filter, compare, and study medicinal plants in detail.</h2>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="filter-panel">
+          <label class="search-field">
+            <span>Search plants</span>
+            <input id="search-input" type="search" placeholder="Search by plant, use, habitat, or system">
+          </label>
+          <label>
+            <span>AYUSH system</span>
+            <select id="system-filter">
+              <option value="all">All systems</option>
+            </select>
+          </label>
+          <label>
+            <span>Healing purpose</span>
+            <select id="use-filter">
+              <option value="all">All uses</option>
+            </select>
+          </label>
+          <label>
+            <span>Region</span>
+            <select id="region-filter">
+              <option value="all">All regions</option>
+            </select>
+          </label>
+          <label class="toggle-favourites">
+            <input id="favourite-filter" type="checkbox">
+            <span>Show bookmarked only</span>
+          </label>
+        </div>
+
+        <div class="results-meta">
+          <p id="results-count">0 plants visible</p>
+          <button class="button tertiary" id="clear-filters">Clear Filters</button>
+        </div>
+
+        <div class="collection-layout">
+          <div class="plant-grid" id="plant-grid"></div>
+
+          <aside class="detail-panel" id="detail-panel">
+            <div class="detail-placeholder" id="detail-placeholder">
+              <p class="eyebrow">Plant Details</p>
+              <h3>Select a plant to open its botanical profile.</h3>
+              <p>The right panel shows habitat, medicinal significance, cultivation methods, audio narration, and your notes.</p>
+            </div>
+            <div class="detail-content hidden" id="detail-content">
+              <div class="detail-media">
+                <div class="detail-illustration" id="detail-illustration"></div>
+                <div class="detail-actions">
+                  <button class="button tertiary" id="speak-button">Play Audio Description</button>
+                  <button class="button tertiary" id="share-button">Share Plant</button>
+                </div>
+              </div>
+              <div class="detail-copy" id="detail-copy"></div>
+              <div class="detail-note">
+                <label for="note-input">My Notes</label>
+                <textarea id="note-input" rows="6" placeholder="Capture cultivation tips, treatment themes, or study reminders."></textarea>
+                <button class="button primary" id="save-note">Save Note</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <template id="plant-card-template">
+    <article class="plant-card">
+      <button class="bookmark-chip" type="button" aria-label="Bookmark plant"></button>
+      <div class="plant-art"></div>
+      <div class="plant-card-body">
+        <p class="plant-system"></p>
+        <h3></h3>
+        <p class="botanical-name"></p>
+        <p class="plant-summary"></p>
+        <div class="tag-row"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
